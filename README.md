@@ -1,0 +1,1 @@
+# swinerd-email-assets
